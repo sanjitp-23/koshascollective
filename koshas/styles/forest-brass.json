@@ -1,0 +1,79 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Forest & Brass",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "navy",
+          "name": "Deep",
+          "color": "#10281F"
+        },
+        {
+          "slug": "navy-mid",
+          "name": "Deep Mid",
+          "color": "#1B3F35"
+        },
+        {
+          "slug": "navy-line",
+          "name": "Deep Line",
+          "color": "#2C4D42"
+        },
+        {
+          "slug": "charcoal",
+          "name": "Text",
+          "color": "#26302B"
+        },
+        {
+          "slug": "brass",
+          "name": "Accent",
+          "color": "#B08D57"
+        },
+        {
+          "slug": "brass-light",
+          "name": "Accent Light",
+          "color": "#C9A36A"
+        },
+        {
+          "slug": "brass-dark",
+          "name": "Accent Dark",
+          "color": "#8A6A3A"
+        },
+        {
+          "slug": "ivory",
+          "name": "Background",
+          "color": "#F6F3EA"
+        },
+        {
+          "slug": "parchment",
+          "name": "Soft Background",
+          "color": "#ECE7D6"
+        },
+        {
+          "slug": "burgundy",
+          "name": "Band",
+          "color": "#2F5A46"
+        },
+        {
+          "slug": "ink-soft",
+          "name": "Soft Text",
+          "color": "#3A4A44"
+        },
+        {
+          "slug": "line",
+          "name": "Hairline",
+          "color": "#DDD6C0"
+        }
+      ],
+      "defaultPalette": false,
+      "defaultGradients": false
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--ivory)",
+      "text": "var(--wp--preset--color--charcoal)"
+    }
+  }
+}

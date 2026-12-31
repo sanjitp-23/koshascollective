@@ -1,0 +1,272 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        {
+          "slug": "navy",
+          "name": "Midnight Navy",
+          "color": "#0D1D2C"
+        },
+        {
+          "slug": "brass",
+          "name": "Antique Brass",
+          "color": "#B69A62"
+        },
+        {
+          "slug": "ivory",
+          "name": "Warm Ivory",
+          "color": "#F5F1E8"
+        },
+        {
+          "slug": "charcoal",
+          "name": "Charcoal",
+          "color": "#292B2D"
+        },
+        {
+          "slug": "burgundy",
+          "name": "Deep Burgundy",
+          "color": "#762F3D"
+        },
+        {
+          "slug": "parchment",
+          "name": "Soft Ivory",
+          "color": "#EBE4D5"
+        },
+        {
+          "slug": "brass-light",
+          "name": "Light Brass",
+          "color": "#DCC899"
+        },
+        {
+          "slug": "brass-dark",
+          "name": "Dark Brass",
+          "color": "#75602F"
+        },
+        {
+          "slug": "ink-soft",
+          "name": "Soft Charcoal",
+          "color": "#55585B"
+        },
+        {
+          "slug": "navy-line",
+          "name": "Navy Line",
+          "color": "#2C3D4E"
+        },
+        {
+          "slug": "line",
+          "name": "Hairline",
+          "color": "#DCD4C3"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "slug": "heading",
+          "name": "Playfair Display (headings)",
+          "fontFamily": "'Playfair Display', Georgia, serif"
+        },
+        {
+          "slug": "accent",
+          "name": "Playfair Display (quotations)",
+          "fontFamily": "'Playfair Display', Georgia, serif"
+        },
+        {
+          "slug": "body",
+          "name": "Inter",
+          "fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        },
+        {
+          "slug": "signature",
+          "name": "Signature",
+          "fontFamily": "'French Script MT', 'Rouge Script', 'Segoe Script', cursive"
+        },
+        {
+          "slug": "arial",
+          "name": "Arial",
+          "fontFamily": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "slug": "calibri",
+          "name": "Calibri",
+          "fontFamily": "Calibri, Carlito, 'Segoe UI', sans-serif"
+        },
+        {
+          "slug": "cambria",
+          "name": "Cambria",
+          "fontFamily": "Cambria, Georgia, serif"
+        },
+        {
+          "slug": "garamond",
+          "name": "Garamond",
+          "fontFamily": "Garamond, 'EB Garamond', Baskerville, Georgia, serif"
+        },
+        {
+          "slug": "georgia",
+          "name": "Georgia",
+          "fontFamily": "Georgia, serif"
+        },
+        {
+          "slug": "times",
+          "name": "Times New Roman",
+          "fontFamily": "'Times New Roman', Times, serif"
+        },
+        {
+          "slug": "verdana",
+          "name": "Verdana",
+          "fontFamily": "Verdana, Geneva, sans-serif"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "0.9375rem",
+          "fluid": false
+        },
+        {
+          "slug": "base",
+          "name": "Body",
+          "size": "1.125rem",
+          "fluid": false
+        },
+        {
+          "slug": "large",
+          "name": "Heading 3",
+          "size": "1.375rem",
+          "fluid": false
+        },
+        {
+          "slug": "x-large",
+          "name": "Heading 2",
+          "size": "1.875rem",
+          "fluid": {
+            "min": "1.5rem",
+            "max": "1.875rem"
+          }
+        },
+        {
+          "slug": "xx-large",
+          "name": "Page title",
+          "size": "2.625rem",
+          "fluid": {
+            "min": "2rem",
+            "max": "2.625rem"
+          }
+        },
+        {
+          "slug": "display",
+          "name": "Home banner",
+          "size": "3.375rem",
+          "fluid": {
+            "min": "2.25rem",
+            "max": "3.375rem"
+          }
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1200px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--ivory)",
+      "text": "var(--wp--preset--color--charcoal)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "var(--wp--preset--font-size--base)",
+      "lineHeight": "1.7"
+    },
+    "spacing": {
+      "blockGap": "1.5rem",
+      "padding": {
+        "left": "1.5rem",
+        "right": "1.5rem"
+      }
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--burgundy)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--navy)"
+          }
+        }
+      },
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--navy)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontWeight": "500",
+          "lineHeight": "1.2",
+          "letterSpacing": "-0.005em"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--navy)",
+          "text": "var(--wp--preset--color--ivory)"
+        },
+        "border": {
+          "radius": "0"
+        },
+        "typography": {
+          "fontSize": "0.9375rem",
+          "fontWeight": "600",
+          "letterSpacing": "0.04em"
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--burgundy)",
+            "text": "var(--wp--preset--color--ivory)"
+          }
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xx-large)",
+          "lineHeight": "1.12"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--x-large)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--large)",
+          "fontWeight": "600",
+          "lineHeight": "1.3"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

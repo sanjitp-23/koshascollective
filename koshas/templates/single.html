@@ -1,0 +1,77 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+<main class="wp-block-group"><!-- wp:group {"align":"full","className":"koshas-section koshas-article","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull koshas-section koshas-article"><!-- wp:shortcode -->
+[koshas_breadcrumbs]
+<!-- /wp:shortcode -->
+
+<!-- wp:post-title {"level":1,"fontSize":"xx-large"} /-->
+
+<!-- wp:post-excerpt {"className":"koshas-standfirst"} /-->
+
+<!-- wp:group {"className":"koshas-byline","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group koshas-byline"><!-- wp:post-author {"showAvatar":false,"showBio":false,"byline":""} /-->
+
+<!-- wp:post-date /-->
+
+<!-- wp:shortcode -->
+[koshas_readtime]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:post-featured-image {"aspectRatio":"16/9","className":"koshas-lead-image"} /-->
+
+<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+<!-- wp:post-terms {"term":"post_tag","className":"koshas-tags"} /-->
+
+<!-- wp:shortcode -->
+[koshas_share]
+<!-- /wp:shortcode -->
+
+<!-- wp:group {"className":"koshas-authorbox","backgroundColor":"parchment"} -->
+<div class="wp-block-group koshas-authorbox has-parchment-background-color has-background"><!-- wp:paragraph {"className":"koshas-eyebrow"} -->
+<p class="koshas-eyebrow">About the author</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-author {"avatarSize":96,"showBio":true,"byline":""} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"koshas-postnav","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group koshas-postnav"><!-- wp:post-navigation-link {"type":"previous","label":"Previous","showTitle":true} /-->
+
+<!-- wp:post-navigation-link {"label":"Next","showTitle":true} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"koshas-section","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull koshas-section"><!-- wp:group {"align":"wide"} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"level":2,"fontSize":"x-large"} -->
+<h2 class="wp-block-heading has-x-large-font-size">Continue reading</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":5,"className":"koshas-related","query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+<div class="wp-block-query koshas-related"><!-- wp:post-template {"className":"koshas-grid koshas-related","layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","className":"koshas-thumb"} /-->
+
+<!-- wp:post-terms {"term":"category","className":"koshas-eyebrow"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true} /-->
+
+<!-- wp:post-excerpt {"excerptLength":18} /-->
+
+<!-- wp:group {"className":"koshas-meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group koshas-meta"><!-- wp:post-author-name /-->
+
+<!-- wp:post-date /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"koshas/cta"} /--></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
